@@ -1,1 +1,1 @@
-Welcome to the LinuxScripts wiki!
+Welcome to the wiki!
